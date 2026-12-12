@@ -3,6 +3,9 @@
    No "Iniciar compra" (pagina do carrinho ou carrinho lateral), confere se cada robe com bordado ainda tem o
    "Bordados Adicionais" que ele exige; se faltar, recoloca e volta ao carrinho com um aviso.
    Robe que saiu do carrinho nao exige nada. Conferencia por id de variacao (link ?variant= do item). */
+(function () {   // carrega tambem as amostras das cores de tecido (cores-variantes.js)
+  try { var sc = document.createElement('script'); sc.src = 'https://karolynegoncalves-sudo.github.io/leve-sonho-bordado/cores-variantes.js'; sc.defer = true; (document.head || document.documentElement).appendChild(sc); } catch (e) {}
+})();
 (function () {
   var m = document.cookie.match(/(?:^|; )lsb_token=([^;]*)/), t = m ? decodeURIComponent(m[1]) : '';
   var g; try { g = JSON.parse(localStorage.getItem('lsb_pecas') || '{}'); } catch (e) { g = {}; }
