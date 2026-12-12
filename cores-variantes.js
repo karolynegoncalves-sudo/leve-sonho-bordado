@@ -7,6 +7,11 @@
     'amarelo manteiga': '#f3e3a0', 'verde tiffany': '#0abab5', 'verde esmeralda': '#00875a', 'verde petróleo': '#1b4f4a',
     'rosa gold': '#e6b7a9', 'rosa chiclete': '#f07aa8', 'laranja neon': '#ff5f1f', 'pérola': '#f2ede4', 'rose': '#e8b4b8',
     'fúcsia': '#d1127a', 'terracota': '#c0603f', 'vinho': '#6d1a2c', 'verde água': '#7fdcc5', 'verde limão': '#9acd32',
+    'azul marinho': '#1f2a5c', 'azul turquesa': '#30c5d2', 'azul claro': '#9fd3f5', 'azul royal': '#4169e1', 'azul bebê': '#a9d2f0',
+    'rosa claro': '#f7c6d0', 'rosa bebê': '#f6c1cf', 'rosa': '#f4a6bd', 'verde menta': '#a8e6cf', 'verde oliva': '#6b6b2a',
+    'verde bandeira': '#1f9d3a', 'verde escuro': '#1d4d35', 'lilás': '#c8a2e8', 'violeta': '#7a3fb5', 'roxo': '#5b2a86', 'pink': '#e0218a',
+    'salmão': '#f4907a', 'laranja': '#ff8c00', 'vermelho': '#d10000', 'marsala': '#8a2c3a', 'marrom': '#6b3e26', 'preto': '#000000',
+    'branco': '#ffffff', 'prata': '#c0c0c0', 'cinza': '#9e9e9e', 'dourado': '#d4a017', 'champagne': '#efe0c4', 'amarelo': '#ffd700',
     'off white': '#f5f1e8', 'nude': '#e3c4a8', 'bege': '#d8c3a5', 'caramelo': '#b5713b', 'mostarda': '#d4a017'
   };
   function pintar() {
