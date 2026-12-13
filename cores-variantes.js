@@ -16,7 +16,7 @@
   };
   // Karol 12/12: cores de tecido que sairam da loja. Escondidas aqui ate o Outros Canais apagar as variacoes.
   // Amarelo canario fica, mas com tom de amarelo manteiga (vai ser renomeado).
-  var OCULTAR = ['azul petróleo', 'verde tiffany', 'azul tiffany', 'rosa gold', 'rosa chiclete', 'laranja neon', 'laranja', 'verde água'];
+  var OCULTAR = []; // 13/12: as cores foram escondidas pelo Outros Canais na Nuvemshop (12/12); lista vazia de proposito
   function esconder() {
     [].forEach.call(document.querySelectorAll('.js-color-variants-container a.js-variant-button, .js-color-variants-container option'), function (el) {
       var nome = (el.getAttribute('data-option') || el.value || '').trim().toLowerCase();
