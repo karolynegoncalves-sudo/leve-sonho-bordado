@@ -6,6 +6,14 @@
 (function () {   // carrega tambem as amostras das cores de tecido (cores-variantes.js)
   try { var sc = document.createElement('script'); sc.src = 'https://karolynegoncalves-sudo.github.io/leve-sonho-bordado/cores-variantes.js'; sc.defer = true; (document.head || document.documentElement).appendChild(sc); } catch (e) {}
 })();
+(function () {   // interruptor (17/12, recesso): com {"ligado": false} em interruptor.json, esconde a caixa do bordado
+  fetch('https://karolynegoncalves-sudo.github.io/leve-sonho-bordado/interruptor.json?' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.json(); }).then(function (j) {
+      if (!j || j.ligado !== false) return;
+      var st = document.createElement('style'); st.textContent = '#lsb-bordado{display:none!important}';
+      (document.head || document.documentElement).appendChild(st);
+    }).catch(function () {});
+})();
 (function () {
   var m = document.cookie.match(/(?:^|; )lsb_token=([^;]*)/), t = m ? decodeURIComponent(m[1]) : '';
   var g; try { g = JSON.parse(localStorage.getItem('lsb_pecas') || '{}'); } catch (e) { g = {}; }
