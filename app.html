@@ -616,6 +616,13 @@ function lsbImg(p) { return LSB_IMG[p] || p; }</script>
   function adicionais() {
     return { peito: $('bPeito').checked, costas: $('bCostas').checked || $('bCoracao').checked, data: $('temData').checked };
   }
+  // onde esta o que falta (px do topo do app): a pagina rola ate la (26/12, Comprar abaixo da caixa)
+  function alvoFalta() {
+    var r = $('resumo').querySelector('span[style*="b5476b"]'); if (r) return r;
+    var a = document.querySelector('.aviso.erro'); if (a && !a.hidden && a.offsetParent) return a;
+    if (!$('dataEvento').value) return $('dataEvento');
+    return null;
+  }
   function falta() {
     var r = $('resumo').querySelector('span[style*="b5476b"]');
     if (r) return 'Falta: ' + r.textContent;
@@ -627,6 +634,7 @@ function lsbImg(p) { return LSB_IMG[p] || p; }</script>
   function avisar() {
     var e = desligado ? { lsb: 'estado', pronto: true, ad: NADA } : { lsb: 'estado', pronto: !$('comprar').disabled, ad: adicionais() };
     e.falta = e.pronto ? '' : falta();
+    if (!e.pronto) { var el = alvoFalta(); if (el) e.y = Math.round(el.getBoundingClientRect().top + window.scrollY); }
     var s = JSON.stringify(e); if (s !== ultimo) { ultimo = s; parent.postMessage(e, '*'); }
   }
   setInterval(avisar, 400);
